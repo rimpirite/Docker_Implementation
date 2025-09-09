@@ -1,0 +1,5 @@
+DockerDemo\startDocker.class
+DockerDemo\EdgeStandalone.class
+DockerDemo\stopDocker.class
+DockerDemo\chromeStandalone.class
+DockerDemo\firefoxStandalone.class
